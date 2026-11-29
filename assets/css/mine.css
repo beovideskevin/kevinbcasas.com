@@ -1,0 +1,17 @@
+.fa-socrates:before {
+	content: "";
+	background: url("images/socrates.png") center / 50% 50% no-repeat;
+}
+
+.fa-pa:before {
+	content: "";
+	background: url("images/pa.png") center / 50% 50% no-repeat;
+}
+
+#header nav li {
+	vertical-align: middle;
+}
+
+#header nav li a {
+   display: inline !important;
+}
