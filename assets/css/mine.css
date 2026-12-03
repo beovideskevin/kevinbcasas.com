@@ -1,9 +1,9 @@
-.fa-socrates:before {
+.socrates:before {
 	content: "";
 	background: url("images/socrates.png") center / 50% 50% no-repeat;
 }
 
-.fa-pa:before {
+.pa:before {
 	content: "";
 	background: url("images/pa.png") center / 50% 50% no-repeat;
 }
@@ -25,4 +25,27 @@
 		opacity: 1 !important;
         font-size: 1.25em !important;
     }
+}
+
+#header .page1 {
+	display: none;
+}
+
+#header .page2 {
+	display: none;
+}
+
+html.skip-intro-page0 #header .page0, html.skip-intro-page1 #header .page1, html.skip-intro-page2 #header .page2 {
+	-moz-animation: none !important;
+	-webkit-animation: none !important;
+	-ms-animation: none !important;
+	animation: none !important;
+}
+
+html.skip-intro-page0 #header .page0, html.skip-intro-page1 #header .page1, html.skip-intro-page2 #header .page2 {
+	-moz-transform: translate3d(0,0,0);
+	-webkit-transform: translate3d(0,0,0);
+	-ms-transform: translate3d(0,0,0);
+	transform: translate3d(0,0,0);
+	opacity: 1;
 }

@@ -64,11 +64,20 @@
 					<p id="subtitle">Senior Full Stack Developer</p>
 					<nav>
 						<ul>
-							<li><a href="https://www.linkedin.com/in/beovideskevin" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://github.com/beovideskevin" class="icon brands fa-github" target="_blank"><span class="label">Github</span></a></li>
-							<li><a href="https://www.socrates.es" class="icon solid fa-socrates" target="_blank"><span class="label">Blog</span></a></li>
-							<!-- <li><a href="https://poesiaumentada.com/" class="icon solid fa-pa" target="_blank"><span class="label">PA</span></a></li> -->
-							<li><a href="https://www.amazon.com/Perspectiva-del-arte-digital-Spanish/dp/B08LNL5BW8" class="icon solid fa-book-open" target="_blank"><span class="label">Libro</span></a></li>
+							<li class="page0"><a href="https://www.linkedin.com/in/beovideskevin" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
+							<li class="page0"><a href="https://github.com/beovideskevin" class="icon brands fa-github" target="_blank"><span class="label">Github</span></a></li>
+							<li class="page0"><a href="https://www.credly.com/badges/41e08f71-f949-495d-8f41-0203e657d69f/public_url" class="icon brands fa-aws" target="_blank"><span class="label">Github</span></a></li>
+							<li class="page0"><a href="javascript:;" class="icon solid fa-chevron-right page-button" data-show="1" data-hide="0"><span class="label">Next</span></a></li>
+
+							<li class="page1"><a href="https://www.socrates.es" class="icon solid socrates" target="_blank"><span class="label">Blog</span></a></li>
+							<li class="page1"><a href="https://poesiaumentada.com/" class="icon solid pa" target="_blank"><span class="label">PA</span></a></li>
+							<li class="page1"><a href="https://www.amazon.com/Perspectiva-del-arte-digital-Spanish/dp/B08LNL5BW8" class="icon solid fa-book-open" target="_blank"><span class="label">Libro</span></a></li>
+							<li class="page1"><a href="javascript:;" class="icon solid fa-chevron-right page-button" data-show="2" data-hide="1"><span class="label">Next</span></a></li>
+
+							<li class="page2"><a href="https://www.facebook.com/kevinbcasas/" class="icon brands fa-facebook" target="_blank"><span class="label">FB</span></a></li>
+							<li class="page2"><a href="https://www.instagram.com/kevinbcasas/" class="icon brands fa-instagram" target="_blank"><span class="label">IG</span></a></li>
+							<li class="page2"><a href="https://www.youtube.com/@kevinbcasas" class="icon brands fa-youtube" target="_blank"><span class="label">YT</span></a></li>
+							<li class="page2"><a href="javascript:;" class="icon solid fa-chevron-left page-button" data-show="0" data-hide="2"><span class="label">Back</span></a></li>
 						</ul>
 					</nav>
 				</header>
@@ -81,7 +90,39 @@
 			</div>
 		</div>
 		<script>
-			window.onload = function() { document.body.classList.remove('is-preload'); }
+			window.onload = function() { 
+				document.body.classList.remove('is-preload'); 
+
+				const pages = [
+					document.getElementsByClassName("page0"),
+					document.getElementsByClassName("page1"),
+					document.getElementsByClassName("page2")
+				]
+
+				const toggleDisplay = (page, value) => {
+					Array.from(page).forEach(element => {
+						element.style.display = value;
+					});
+				}
+
+				document.querySelectorAll(".page-button").forEach((elem) => {
+					elem.addEventListener("click", () => {	
+						const show = Number(elem.dataset.show);
+						const hide = Number(elem.dataset.hide);
+						
+						for (let i = 0; i < pages.length; i++) {
+							if (i === show) {
+								continue;	
+							}
+							toggleDisplay(pages[i], "none");
+						}
+						
+						toggleDisplay(pages[show], "inline-block");
+
+						document.documentElement.classList.add("skip-intro-page" + hide);
+					});
+				});
+			}
 			window.ontouchmove = function() { return false; }
 			window.onorientationchange = function() { document.body.scrollTop = 0; }
 		</script>
