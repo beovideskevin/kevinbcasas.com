@@ -1,6 +1,6 @@
 # Kevin B. Casas
 
-A personal portfolio website for Kevin Beovides Casas, a senior software engineer with more than 14 years of experience architecting scalable distributed systems.
+A personal portfolio website for Kevin Beovides Casas, a senior software engineer with more than 14 years of experience architecting scalable distributed systems. Check it out: [kevinbcasas.com](htps://www.kevinbcasas.com) 
 
 ## Preview
 
