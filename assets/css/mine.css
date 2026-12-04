@@ -1,22 +1,24 @@
-.socrates:before {
-	content: "";
-	background: url("images/socrates.png") center / 50% 50% no-repeat;
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+body, input, select, textarea {
+	font-family: 'Montserrat', sans-serif;
 }
 
-.pa:before {
-	content: "";
-	background: url("images/pa.png") center / 50% 50% no-repeat;
+#header h1 {
+	font-weight: 600;
 }
 
-#header nav li {
-	vertical-align: middle;
-}
-
-#header nav li a {
-   display: inline !important;
+#header p {
+	font-weight: 500;
 }
 
 #subtitle {
+    /* display: inline-block;
+    padding: 0.4em 0.8em;
+    border-radius: 0.5em;
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); */
 	font-size: 1.5em !important;
 }
 
@@ -27,22 +29,54 @@
     }
 }
 
-#header .page1 {
+#header nav li {
+	vertical-align: middle;
+}
+
+#header nav li a {
+   display: inline !important;
+}
+
+.socrates:before {
+	content: "";
+	background: url("images/socrates.png") center / 50% 50% no-repeat;
+}
+
+.pa:before {
+	content: "";
+	background: url("images/pa.png") center / 50% 50% no-repeat;
+}
+
+.ed:before {
+	content: "";
+	background: url("images/ed.png") center / 50% 50% no-repeat;
+}
+
+#header .page1, 
+#header .page2,
+#header .page3,
+#header .page4 {
 	display: none;
 }
 
-#header .page2 {
-	display: none;
-}
-
-html.skip-intro-page0 #header .page0, html.skip-intro-page1 #header .page1, html.skip-intro-page2 #header .page2 {
+html.skip-intro-page0 #header .page0,
+html.skip-intro-page1 #header .page1, 
+html.skip-intro-page2 #header .page2, 
+html.skip-intro-page3 #header .page3, 
+html.skip-intro-page4 #header .page4 
+{
 	-moz-animation: none !important;
 	-webkit-animation: none !important;
 	-ms-animation: none !important;
 	animation: none !important;
 }
 
-html.skip-intro-page0 #header .page0, html.skip-intro-page1 #header .page1, html.skip-intro-page2 #header .page2 {
+html.skip-intro-page0 #header .page0,
+html.skip-intro-page1 #header .page1, 
+html.skip-intro-page2 #header .page2, 
+html.skip-intro-page3 #header .page3, 
+html.skip-intro-page4 #header .page4 
+{
 	-moz-transform: translate3d(0,0,0);
 	-webkit-transform: translate3d(0,0,0);
 	-ms-transform: translate3d(0,0,0);
