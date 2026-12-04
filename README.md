@@ -31,7 +31,7 @@ The website presents Kevin's professional profile and provides direct links to:
 - `assets/sass/` - SCSS source files
 - `assets/webfonts/` - Font Awesome web fonts
 - `assets/css/images/` - Website backgrounds and icons
-- `docs/home.png` - README and project preview image
+- `docs/screenshot.jpg` - Project preview image
 
 ## Run locally
 
