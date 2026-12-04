@@ -4,7 +4,7 @@ A personal portfolio website for Kevin Beovides Casas, a senior software enginee
 
 ## Preview
 
-![Kevin B. Casas website preview](docs/home.png)
+![Kevin B. Casas website preview](docs/screenshot.png)
 
 ## About
 
