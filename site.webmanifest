@@ -3,7 +3,7 @@
   "short_name": "KBC",
   "icons": [
     {
-      "src": "/assets/icons/icon-64.png",
+      "src": "/assets/icons/kitten-64.png",
       "type": "image/png",
       "sizes": "64x64"
     },
